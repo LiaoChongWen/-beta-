@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+截圖 2026-02-19 晚上11.11.37.png
